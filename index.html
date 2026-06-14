@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>zoooo</h1>
+
+    <button>Vidi zivotinje</button>
+
+    <script>
+        document.querySelector('button').addEventListener('click', function() {
+            document.querySelector('h1').textContent = 'Zivotinje: Lav, Tigar, Medved';
+            document.querySelector('button').function = function() {
+                document.querySelector('h1').textContent = 'zoooo';
+                document.querySelector('button').textContent = 'Vidi zivotinje';
+                document.querySelector('button').onclick = arguments.callee;              
+            }
+        });
+        </script>
+
+</body>
+</html>
